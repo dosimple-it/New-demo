@@ -33,7 +33,7 @@ window.VACANCIES = String.raw`
 START
 
 Title: HR Executive
-Sample: yes
+
 Location: Coimbatore
 Type: Full time
 Experience: 1 to 3 years
@@ -46,7 +46,7 @@ Details:
 - Good spoken Tamil and English
 
 Title: Digital Marketing Executive
-Sample: yes
+
 Location: Kinathukadavu
 Type: Full time
 Experience: Freshers can apply
