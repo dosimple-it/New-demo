@@ -40,6 +40,7 @@ Experience: 1 to 3 years
 Salary: Rs 18,000 to 25,000 per month
 Openings: 2
 Posted: 01-01-2027
+Last date: 31-01-2027
 Details:
 - Screen resumes and schedule interviews
 - Keep joining documents complete
@@ -53,6 +54,7 @@ Experience: Freshers can apply
 Salary: Rs 15,000 to 20,000 per month
 Openings: 1
 Posted: 01-01-2027
+Last date: 31-01-2027
 Details:
 - Plan and publish social media posts
 - Reply to customer enquiries
